@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(255, 241, 223);
+}
+
+.container{
+    background-color: #242424;
+    max-width: 20rem;
+    width: 100%;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 7px;
+}
+
+.display{
+    height: 2rem;
+    padding: 10px;
+    font-size: 32px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: black;
+    color: rgb(54, 158, 99);
+    overflow-x:  auto;
+    white-space: wrap;
+}   
+
+.controls{
+    user-select: none;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 0.5rem;
+    padding: 15px 0;
+}
+
+.controls button {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #333333;
+    color: white;
+    font-size: 20px;
+    border: none;
+    padding: 20px 0;
+    transition: all linear 0.2s;
+}
+
+.controls button:hover {
+    scale: 1.1;
+}
+ 
+.controls button:active {
+    scale: 0.85;
+}
+
+.controls .clear{
+    background-color: crimson;
+    grid-column: span 3;
+}
+
+.controls .equal{
+    background-color: rgb(13, 164, 215);
+    grid-column: span 2;
+}
+
+.controls .operator{
+    background-color: orange;
+}
